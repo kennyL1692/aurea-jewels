@@ -35,8 +35,25 @@ const observer = new IntersectionObserver(
 document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
 
 /* === HERO IMAGE PAN === */
-const heroImg = document.querySelector('.hero-right > img');
+const heroImg = document.querySelector('.hero-bg > img');
 if (heroImg) setTimeout(() => heroImg.classList.add('pan'), 120);
+
+/* === HERO WORD REVEAL === */
+(function () {
+  const words = document.querySelectorAll('.hero-headline .word');
+  if (!words.length) return;
+  words.forEach((word, i) => {
+    setTimeout(() => {
+      word.classList.add('visible');
+      // After the last word, fade in the subtitle + CTAs
+      if (i === words.length - 1) {
+        setTimeout(() => {
+          document.querySelector('.hero-sub-wrap')?.classList.add('visible');
+        }, 420);
+      }
+    }, 820 + i * 520);
+  });
+})();
 
 /* === ACTIVE NAV LINK === */
 const currentPage = window.location.pathname.split('/').pop() || 'index.html';
