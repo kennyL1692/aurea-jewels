@@ -267,7 +267,7 @@ h4 { font-size: clamp(1.1rem, 1.8vw, 1.5rem); }
 /* Main content block */
 .hero-content {
   position: relative; z-index: 3;
-  padding: 5rem 5% 4rem 7%;
+  padding: 10rem 5% 4rem 7%;
   max-width: 800px;
 }
 
@@ -288,9 +288,9 @@ h4 { font-size: clamp(1.1rem, 1.8vw, 1.5rem); }
 .hero-headline {
   display: flex;
   flex-direction: column;
-  font-size: clamp(5rem, 9.5vw, 12rem);
+  font-size: clamp(3.8rem, 6.5vw, 8.5rem);
   font-weight: 300;
-  line-height: 0.88;
+  line-height: 0.9;
   letter-spacing: -0.01em;
   color: var(--white);
   margin-bottom: 3rem;
@@ -965,7 +965,7 @@ h4 { font-size: clamp(1.1rem, 1.8vw, 1.5rem); }
 
 @media (max-width: 900px) {
   .hero-frame { inset: 1.2rem; }
-  .hero-content { padding: 5rem 5% 4rem 5%; }
+  .hero-content { padding: 9rem 5% 4rem 5%; }
   .hero-product-tag { right: 3%; bottom: 4rem; }
 }
 
@@ -976,8 +976,8 @@ h4 { font-size: clamp(1.1rem, 1.8vw, 1.5rem); }
 
   .hero-frame { inset: 0.8rem; }
   .hero-frame::before, .hero-frame::after { width: 48px; height: 48px; }
-  .hero-content { padding: 5rem 4% 3rem 4%; max-width: 100%; }
-  .hero-headline { font-size: clamp(3.8rem, 10vw, 6rem); }
+  .hero-content { padding: 8rem 4% 3rem 4%; max-width: 100%; }
+  .hero-headline { font-size: clamp(3rem, 9vw, 5.5rem); }
   .hero-product-tag { display: none; }
   .hero-scroll-hint { display: none; }
 
